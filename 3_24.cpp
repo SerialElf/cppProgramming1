@@ -5,6 +5,8 @@ int main() {
 
    int totalChange;
 
+   cin >> totalChange;
+
    if (totalChange == 0) {
     cout << "No change" << endl;
    }
