@@ -18,6 +18,9 @@ int main() {
     else if ((highwayNumber % 2) == 0) {
         cout << "I-" << highwayNumber << " is auxiliary, serving I-" << highwayNumber % 100 << ", going east/west." << endl;
     }
+    else {
+        cout << "I-" << highwayNumber << " is auxiliary, serving I-" << highwayNumber % 100 << ", going north/south." << endl;
+    }
 
    return 0;
 }
