@@ -23,7 +23,7 @@ int main() {
     login += "_";
     login += to_string(number % 10);
 
-    cout << "Your Login name: " << login << endl;
+    cout << "Your login name: " << login << endl;
 	
 	return 0;
 }
