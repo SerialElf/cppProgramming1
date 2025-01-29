@@ -14,9 +14,14 @@ int main() {
         login = first;
     }
     else {
-        login = first.at(0);
-        login = login + first.at(1)
+        for (int i = 0; i < 6; i++) {
+            login += first.at(i);
+        }
     }
+
+    login += last.at(0);
+    login += "_";
+    login += to_string(number);
 
     cout << first << last << number << login << endl;
 	
