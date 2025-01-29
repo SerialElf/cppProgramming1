@@ -7,7 +7,7 @@ int main() {
    cin >> highwayNumber;
 
     if ((highwayNumber <=0) || ((highwayNumber % 100) == 0)){
-    cout << highwayNumber << " is not a valid interstate highway number. " << endl;
+    cout << highwayNumber << " is not a valid interstate highway number." << endl;
     }
     else if ((highwayNumber < 100) && ((highwayNumber % 2) == 0)){
         cout << "I-" << highwayNumber << " is primary, going east/west." << endl;
