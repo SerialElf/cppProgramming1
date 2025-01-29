@@ -11,8 +11,12 @@ int main() {
     if ((inputYear % 100) != 0){
         isLeapYear = true;
     }
+    else if ((inputYear % 400) == 0) {
+        isLeapYear = true;
+    }
    }
 
+    cout << inputYear;
 
     if (isLeapYear == false){
         cout << " - not a leap year" << endl;
@@ -20,5 +24,6 @@ int main() {
     else {
         cout << " - leap year" << endl;
     }
+
    return 0;
 }
