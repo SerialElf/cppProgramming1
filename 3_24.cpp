@@ -28,6 +28,16 @@ int main() {
     numP = remainingChange % 5;
     
     cout << numDo << numQ << numDi << numN << numP << endl;
+    
+    if ( numDo > 0) {
+        cout << numDo << " Dollars" << endl;
+    }
+    if ( numQ > 0) {
+        cout << numQ << " Quarters" << endl;
+    }
+    if ( numD > 0){
+        cout << numD << " Dimes" << endl;
+    }
 
    }
 
