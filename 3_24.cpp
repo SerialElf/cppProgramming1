@@ -27,7 +27,7 @@ int main() {
     numN = remainingChange / 5;
     numP = remainingChange % 5;
     
-    cout << numDo << numQ << numDi << numN << numP << endl;
+    //cout << numDo << numQ << numDi << numN << numP << endl;
     
     if ( numDo > 0) {
         cout << numDo << " Dollars" << endl;
@@ -38,8 +38,12 @@ int main() {
     if ( numDi > 0){
         cout << numDi << " Dimes" << endl;
     }
-
-   }
+    if ( numN > 0) {
+        cout << numN << " Nickels" << endl;
+    }
+    if ( numP > 0) {
+        cout << numP << " Pennies" << endl;
+    }
 
    return 0;
 }
