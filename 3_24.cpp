@@ -32,30 +32,36 @@ int main() {
     if ((numDo > 0) && (numDo != 1)) {
         cout << numDo << " Dollars" << endl;
     }
-    else {
+    else if (numDo > 0) {
         cout << numDo << " Dollars" << endl;
     }
 
     if ((numQ > 0) && (numQ != 1)) {
         cout << numQ << " Quarters" << endl;
     }
-    else {
+    else if (numQ > 0) {
         cout << numQ << " Quarter" << endl;
     }
 
     if ((numDi > 0) && (numDi !=1)){
         cout << numDi << " Dimes" << endl;
     }
-    else {
+    else if (numDi > 0) {
         cout << numDi << " Dime" << endl;
     }
 
-    if (numN > 0) {
+    if ((numN > 0) && (numN != 1)) {
         cout << numN << " Nickels" << endl;
     }
+    else if (numN > 0) {
+        cout << numN << " Nickel" << endl;
+    }
 
-    if (numP > 0) {
+    if ((numP > 0) && (numP != 1)) {
         cout << numP << " Pennies" << endl;
+    }
+    else if (numP > 0) {
+        cout << numP << " Penny" << endl;
     }
    }
 
