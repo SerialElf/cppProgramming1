@@ -29,29 +29,32 @@ int main() {
     
     //cout << numDo << numQ << numDi << numN << numP << endl;
     
-    if ( numDo > 0) {
+    if ((numDo > 0) && (numDo != 1)) {
+        cout << numDo << " Dollars" << endl;
+    }
+    else {
         cout << numDo << " Dollars" << endl;
     }
 
-    if (( numQ > 0) && (numQ != 1)) {
+    if ((numQ > 0) && (numQ != 1)) {
         cout << numQ << " Quarters" << endl;
     }
-    else ( numQ == 1 ) {
+    else {
         cout << numQ << " Quarter" << endl;
     }
 
-    if (( numDi > 0) && (numDi !=1)){
+    if ((numDi > 0) && (numDi !=1)){
         cout << numDi << " Dimes" << endl;
     }
     else {
         cout << numDi << " Dime" << endl;
     }
 
-    if ( numN > 0) {
+    if (numN > 0) {
         cout << numN << " Nickels" << endl;
     }
 
-    if ( numP > 0) {
+    if (numP > 0) {
         cout << numP << " Pennies" << endl;
     }
    }
