@@ -21,9 +21,9 @@ int main() {
 
     login += last.at(0);
     login += "_";
-    login += to_string(number);
+    login += to_string(number % 10);
 
-    cout << first << last << number << login << endl;
+    cout << "Your Login name: " << login << endl;
 	
 	return 0;
 }
