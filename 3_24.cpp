@@ -33,7 +33,7 @@ int main() {
         cout << numDo << " Dollars" << endl;
     }
     else if (numDo > 0) {
-        cout << numDo << " Dollars" << endl;
+        cout << numDo << " Dollar" << endl;
     }
 
     if ((numQ > 0) && (numQ != 1)) {
