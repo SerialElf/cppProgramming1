@@ -44,6 +44,7 @@ int main() {
     if ( numP > 0) {
         cout << numP << " Pennies" << endl;
     }
+   }
 
    return 0;
 }
