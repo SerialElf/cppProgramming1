@@ -11,14 +11,14 @@ int main() {
     cout << "No change" << endl;
    }
    else {
-    int numDO;
+    int numDo;
     int numQ;
     int numDi;
     int numN;
     int numP;
     int remainingChange;
 
-    numDO = totalChange / 100;
+    numDo = totalChange / 100;
     remainingChange = totalChange % 100;
     numQ = totalChange / 25;
     remainingChange = remainingChange % 25;
@@ -27,7 +27,7 @@ int main() {
     numN = remainingChange / 5;
     numP = remainingChange % 5;
     
-    cout << numQ << numDi << numN << numP << endl;
+    cout << numDo << numQ << numDi << numN << numP << endl;
 
    }
 
