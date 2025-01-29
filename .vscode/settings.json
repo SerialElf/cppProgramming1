@@ -1,6 +1,7 @@
 {
     "files.associations": {
         "*.txt": "hoi4",
-        "iostream": "cpp"
+        "iostream": "cpp",
+        "ostream": "cpp"
     }
 }

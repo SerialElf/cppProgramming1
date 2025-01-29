@@ -35,7 +35,7 @@ int main() {
     if ( numQ > 0) {
         cout << numQ << " Quarters" << endl;
     }
-    if ( numD > 0){
+    if ( numDi > 0){
         cout << numD << " Dimes" << endl;
     }
 
