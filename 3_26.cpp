@@ -8,19 +8,34 @@ int main() {
    string firstName;
    string secondName;
    string thirdName;
-   string output;
    int firstSpace;
-   int secondSpace;
+   int spotAfterFirstSpace;
+   unsigned int secondSpace;
+   int length;
 
     getline(cin, input);
 
     firstSpace = input.find(" ");
-    secondSpace = input.find(" ");
+    spotAfterFirstSpace = firstSpace + 1;
+    secondSpace = input.find(" ", spotAfterFirstSpace);
+    length = input.size();
 
-    if (secondSpace == "string::npos") {
+    if (secondSpace != 4294967295) {
+        cout << "three names" << endl;
+        cout << firstSpace << endl; 
+        cout << spotAfterFirstSpace << endl;
+        cout << secondSpace << endl;
+    }
+
+
+
+    else {
         //process for two names
         for (int i = 0; i < firstSpace; i++){
-            output += input.at(i);
+            firstName += input.at(i);
+        }
+        for (int i = (firstSpace + 1); i < length; i++) {
+            secondName += input.at(i);
         }
 
     }
