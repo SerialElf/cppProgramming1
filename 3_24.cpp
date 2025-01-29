@@ -20,7 +20,7 @@ int main() {
 
     numDo = totalChange / 100;
     remainingChange = totalChange % 100;
-    numQ = totalChange / 25;
+    numQ = remainingChange / 25;
     remainingChange = remainingChange % 25;
     numDi = remainingChange / 10;
     remainingChange = remainingChange % 10;
