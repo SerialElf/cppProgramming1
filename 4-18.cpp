@@ -15,7 +15,7 @@ int main() {
     }
     else {
         while (val1 < val2){
-            cout << val1;
+            cout << val1 << " ";
             val1 = val1 + 5;
         }
         cout << endl;
