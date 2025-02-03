@@ -10,7 +10,7 @@ int main() {
 
     cin >> val1 >> val2;
 
-    if (val2 > val1) {
+    if (val2 < val1) {
         cout << "Second integer can't be less than the first." << endl;
     }
     else {
