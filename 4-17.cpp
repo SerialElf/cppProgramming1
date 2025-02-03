@@ -5,7 +5,16 @@ using namespace std;
 
 int main() {
    
-   /* Type your code here. */
+   string usrString;
+   string outputString;
+
+   cin >> usrString;
+
+   for (int i = 0; i < usrString.size(); ++i) {
+    if (isalpha(usrString.at(i))) {
+        outputString = outputString + usrString.at(i);
+    }
+   }
 
    return 0;
 }
