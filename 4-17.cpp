@@ -8,7 +8,7 @@ int main() {
    string usrString;
    string outputString;
 
-   cin >> usrString;
+   getline(cin, usrString);
 
    for (int i = 0; i < usrString.size(); ++i) {
     if (isalpha(usrString.at(i))) {
