@@ -16,5 +16,7 @@ int main() {
     }
    }
 
+   cout << outputString << endl;
+
    return 0;
 }
