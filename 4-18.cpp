@@ -14,7 +14,7 @@ int main() {
         cout << "Second integer can't be less than the first." << endl;
     }
     else {
-        while (val1 < val2){
+        while (val1 <= val2){
             cout << val1 << " ";
             val1 = val1 + 5;
         }
