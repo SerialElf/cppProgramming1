@@ -10,6 +10,7 @@ int main() {
 
 	if (val == 1) {
 		cout << 1 << "\t";
+		printed1 = true;
 	}
 
 	while (val > 1) {
