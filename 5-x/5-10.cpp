@@ -4,11 +4,12 @@ using namespace std;
 int main() {
 
 	int val;
+	bool printed1 = false;
 
 	cin >> val;
 
 	if (val == 1) {
-		cout << 1 << "\t" << endl;
+		cout << 1 << "\t";
 	}
 
 	while (val > 1) {
@@ -35,10 +36,15 @@ int main() {
 				}
 				continue;
 			}
-			else {
+			else if (val == 1) {
+				printed1 = true;
 				break;
 			}
 		}
+	}
+
+	if (!printed1) {
+		cout << val << "\t";
 	}
 
 	return 0;
