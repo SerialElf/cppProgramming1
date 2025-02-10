@@ -12,6 +12,22 @@ int main() {
 			usrPsswrd.at(i) = '1';
 			continue;
 		}
+		if (usrPsswrd.at(i) == 'a') {
+			usrPsswrd.at(i) = '@';
+			continue;
+		}
+		if (usrPsswrd.at(i) == 'm') {
+			usrPsswrd.at(i) = 'M';
+			continue;
+		}
+		if (usrPsswrd.at(i) == 'B') {
+			usrPsswrd.at(i) = '8';
+			continue;
+		}
+		if (usrPsswrd.at(i) == 's') {
+			usrPsswrd.at(i) = '$';
+			continue;
+		}
 	}
 
 

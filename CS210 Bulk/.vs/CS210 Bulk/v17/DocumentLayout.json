@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "F:\\School Work\\CS210\\github\\cppProgramming1\\CS210 Bulk\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2EDF79BD-0F04-4C58-9755-BA8442721576}|CS210 Bulk\\CS210 Bulk.vcxproj|F:\\School Work\\CS210\\github\\cppProgramming1\\5-6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{2EDF79BD-0F04-4C58-9755-BA8442721576}|CS210 Bulk\\CS210 Bulk.vcxproj|F:\\School Work\\CS210\\github\\cppProgramming1\\5-7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,14 +18,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "5-6.cpp",
-              "DocumentMoniker": "F:\\School Work\\CS210\\github\\cppProgramming1\\5-6.cpp",
-              "RelativeDocumentMoniker": "..\\5-6.cpp",
-              "ToolTip": "F:\\School Work\\CS210\\github\\cppProgramming1\\5-6.cpp",
-              "RelativeToolTip": "..\\5-6.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Title": "5-7.cpp",
+              "DocumentMoniker": "F:\\School Work\\CS210\\github\\cppProgramming1\\5-7.cpp",
+              "RelativeDocumentMoniker": "..\\5-7.cpp",
+              "ToolTip": "F:\\School Work\\CS210\\github\\cppProgramming1\\5-7.cpp",
+              "RelativeToolTip": "..\\5-7.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-02-10T01:59:16.617Z",
+              "WhenOpened": "2025-02-10T02:08:44.141Z",
               "EditorCaption": ""
             }
           ]
