@@ -30,7 +30,7 @@ int main() {
 		}
 	}
 
-	usrPsswrd = usrPsswrd + "!"
+	usrPsswrd = usrPsswrd + "!";
 
 	cout << usrPsswrd << endl;
 
