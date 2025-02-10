@@ -3,16 +3,19 @@ using namespace std;
 
 int main() {
 
-	int1;
-	int2;
+	int workingInt;
+	int largestInt = 0;
 
-	cin >> int1 >> int2;
+	cin >> workingInt;
 
-	if (int1 > int2) {
-		largestInt = int1;
+	while (workingInt >= 0) {
+		if (workingInt > largestInt) {
+			largestInt = workingInt;
+		}
+		cin >> workingInt;
 	}
 
-	cout << "Largest integer : " << largestInt << endl;
+	cout << "Largest integer: " << largestInt << endl;
 
 	return 0;
 }
