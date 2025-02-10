@@ -7,11 +7,16 @@ int main() {
 
 	cin >> val;
 
+	if (val == 1) {
+		cout << 1 << "\t" << endl;
+	}
+
 	while (val > 1) {
 		for (int i = 0; i < 5; ++i) {
 			cout << val;
+			cout << "\t";
 			if (val > 1 && i < 4) {
-				cout << "\t";
+				//cout << "\t";
 				if (val % 2 == 0) {
 					val = val / 2;
 				}
