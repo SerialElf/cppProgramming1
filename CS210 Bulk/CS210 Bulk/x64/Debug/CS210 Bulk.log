@@ -1,2 +1,3 @@
 ﻿  5-8.cpp
+F:\School Work\CS210\github\cppProgramming1\5-x\5-8.cpp(20,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
   CS210 Bulk.vcxproj -> F:\School Work\CS210\github\cppProgramming1\CS210 Bulk\x64\Debug\CS210 Bulk.exe

@@ -7,22 +7,27 @@ int main() {
 
 	string input;
 	string spaceless;
-	//string reverse;
+	string reverse;
 
 	getline(cin, input);
 
-	for (size_t i = 0; i < input.size(); ++i) {
-		if (isspace(input.at(i))) {
+	for (int i = 0; i < input.size(); ++i) {
+		if (!isspace(input.at(i))) {
 			spaceless = spaceless + input.at(i);
 		}
 	}
 
-	//for (size_t i = input.size() - 1; i >= 0; --i) {
-	//	reverse = spaceless.at(i);
-	//}
+	for (int i = spaceless.size() - 1; i >= 0; --i) {
+		reverse = reverse + spaceless.at(i);
+	}
 
-	cout << input << endl;
-	cout << spaceless << endl;
+	if (spaceless == reverse) {
+		cout << "palindrome: " << input << endl;
+	}
+	else cout << "not a palindrome: " << input << endl;
+
+	//cout << input << endl;
+	//cout << spaceless << endl;
 	//cout << reverse << endl;
 
 	return 0;
