@@ -12,12 +12,22 @@ int main() {
 			cout << val;
 			if (val > 1 && i < 4) {
 				cout << "\t";
-				val--;
+				if (val % 2 == 0) {
+					val = val / 2;
+				}
+				else {
+					val = (val * 3) + 1;
+				}
 				continue;
 			}
 			else if (val > 1 && i == 4) {
 				cout << endl;
-				val--;
+				if(val % 2 == 0) {
+					val = val / 2;
+				}
+				else {
+					val = (val * 3) + 1;
+				}
 				continue;
 			}
 			else {
